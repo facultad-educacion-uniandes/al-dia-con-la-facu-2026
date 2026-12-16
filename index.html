@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Al día con la Facu 2026</title>
+<meta name="claude:search" content="Boletín anual 2026 de la Facultad de Educación de la Universidad de los Andes, en formato de página web. Reúne cifras, fotos, noticias, proyectos y un índice mes a mes con filtros. Tiene estilo de folleto impreso, con papel crema y formas de color. También: newsletter, resumen del año, anuario.">
 <meta name="description" content="Boletín de la Facultad de Educación, edición 2026, en formato página web. Resume el año con cifras, fotos y enlaces a cada noticia: diez años de la Facultad, el primer lugar en Colombia, una beca para docentes, un Hub de innovación con IA, la nueva página con su espacio Alumni y un índice del año mes a mes con filtros. Estilo de folleto impreso: papel crema, serif cursiva, formas de color y manos ilustradas.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400;0,700;1,400;1,700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
@@ -128,6 +129,10 @@ figcaption{font-size:.88rem;font-style:italic;color:var(--gris);line-height:1.35
 .mom p{margin:0 0 10px;font-size:1rem;line-height:1.5}
 .mom a{margin-top:auto;font:600 .85rem var(--sans);text-decoration:none;border-bottom:1.5px solid currentColor;align-self:flex-start;padding:6px 0 2px}
 .mom a:hover{color:var(--red)}
+.proy{display:grid;grid-template-columns:1.2fr 1fr;gap:28px 48px;align-items:center;margin-top:56px;border-top:1.5px solid var(--ink);padding-top:28px}
+.proy h3{font-style:italic;font-weight:700;font-size:clamp(1.7rem,3.4vw,2.3rem);line-height:1.08;margin:0 0 14px;text-wrap:balance}
+.proy .rot{font:600 .8rem var(--sans);color:var(--gris);margin:0 0 10px}
+.proy p:last-child{margin-bottom:0}
 .tambien{margin-top:56px;border-top:1.5px solid var(--ink)}
 .tambien h3{font-style:italic;font-size:1.4rem;margin:18px 0 6px}
 .tambien ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
@@ -194,7 +199,7 @@ footer a{font:600 .85rem var(--sans)}
 @keyframes sube{from{transform:translateY(24px);opacity:0}}
 @media(prefers-reduced-motion:reduce){.sube{animation:none}.im li .s.estrella,.mom .forma{transition:none}}
 @media(max-width:980px){.cifras{grid-template-columns:repeat(3,minmax(0,1fr))}.cf:nth-child(3){border-right:0}.cf:nth-child(-n+3){border-bottom:1px solid var(--linea)}}
-@media(max-width:820px){.moms{grid-template-columns:1fr 1fr}.hero .cab,.nota>.wrap{grid-template-columns:1fr}.tambien ul{grid-template-columns:1fr}}
+@media(max-width:820px){.moms{grid-template-columns:1fr 1fr}.hero .cab,.nota>.wrap{grid-template-columns:1fr}.tambien ul,.proy{grid-template-columns:1fr}}
 @media(max-width:600px){.moms{grid-template-columns:1fr}.forma.grande{--fh:300px}.logo{height:26px}.sol{width:150px;height:150px;top:-85px;right:-85px}
  .cifras{grid-template-columns:1fr 1fr}.cf{border-right:1px solid var(--linea)!important;border-bottom:1px solid var(--linea)}.cf:nth-child(2n){border-right:0!important}
  .im{grid-template-columns:1fr;gap:8px}.im li{grid-template-columns:5.2rem 30px minmax(0,1fr)}.historia{grid-template-columns:96px 1fr}.historia .forma{--fh:96px}.haceres li{grid-template-columns:1fr;gap:2px}}
@@ -365,6 +370,27 @@ footer a{font:600 .85rem var(--sans)}
   <article class="mom"><div class="forma" style="--c:#e9a63a"><img src="fotos/filbo.jpg" alt="Conversatorio en el estand de la Facultad en la FILBo" style="object-position:50% 50%"></div>
    <h3>La Facultad en la FILBo</h3><p>El decano Jorge Baxter en la Feria Internacional del Libro de Bogotá.</p></article>
  </div>
+ <article class="proy" id="pensamiento-critico">
+  <div><p class="rot">Centro de Evaluación · Superintendencia Financiera de Colombia</p>
+   <h3>Pensamiento crítico para analizar riesgos</h3>
+   <p>Nuestro Centro de Evaluación diseñó e implementó una prueba de pensamiento crítico para analistas de riesgos no financieros de entidades vigiladas por la Superintendencia Financiera. Tras la línea de base de 2025, este año hicimos la medición de seguimiento. La prueba se aplicó en Bogotá, Cali y Medellín.</p>
+   <p>Participantes, entidades y Superintendencia recibieron reportes de resultados para reflexionar sobre la importancia del pensamiento crítico en este trabajo e identificar qué aspectos fortalecer. Con las recomendaciones que la Superintendencia compartió tras la línea de base, las entidades ofrecieron cursos, talleres o diplomados a sus analistas.</p></div>
+  <div class="duo">
+   <div class="cifra" style="--c:var(--red)"><b>655</b><span>participantes en la línea de base, 2025</span></div>
+   <div class="cifra" style="--c:var(--blue)"><b>807</b><span>participantes en la medición de seguimiento, 2026</span></div>
+  </div>
+ </article>
+ <article class="proy" id="foro-emad">
+  <div><p class="rot">Comunidad AYEM · 24 de octubre · Virtual</p>
+   <h3>Foro EMAD 2026: planear clases de matemáticas con IA</h3>
+   <p>¿Cómo aprovechar la inteligencia artificial al planear una clase de matemáticas sin ceder el juicio docente? El foro abrió la conversación sobre respuestas convincentes que pueden estar equivocadas, metas de aprendizaje y tareas que invitan a interpretar, justificar y decidir.</p>
+   <p>Participaron Mariana Ramírez, Juan Camilo Cobos, Pedro Gómez, Andrés Pinzón, Carlos Velasco y Alexandra Bulla. El foro hace parte del proyecto Aprender y enseñar matemáticas (AYEM 2026), financiado por el Fondo Puentes de Caña.</p>
+   <div class="leer"><a class="lk llena" href="https://ayem-informe-comunidad-2026.uniandes-5570.chatgpt.site/foro">Conoce el foro <i>↗</i></a><a class="lk" href="https://ued.uniandes.edu.co/category/foros/foro-emad-2026/">Ver las charlas <i>↗</i></a></div></div>
+  <div class="duo">
+   <div class="cifra" style="--c:var(--verde)"><b>320</b><span>asistentes</span></div>
+   <div class="cifra" style="--c:var(--yellow)"><b>6</b><span>charlas en dos paneles</span></div>
+  </div>
+ </article>
  <div class="tambien"><h3>También este año</h3><ul>
   <li><a href="https://facultad-educacion-uniandes.github.io/educacion-proximo-gobierno/"><span class="t">Lo que la educación le exige al nuevo Gobierno: recomendaciones de la Facultad</span><span class="flecha">↗</span></a></li>
   <li><a href="https://educacion.uniandes.edu.co/es/noticias/educacion/recuperar-aprendizajes-choco"><span class="t">Taller de educación en emergencias en Chocó, por invitación de UNICEF</span><span class="flecha">↗</span></a></li>
@@ -429,6 +455,7 @@ const EV=[
  [9,28,9,28,'pos','Abre la convocatoria para la segunda cohorte de becas Urbina',N+'convocatoria-30-becas-jose-urbina-amorocho'],
  [10,15,10,15,'lic','Cóctel de grados 2026-2','https://www.instagram.com/p/DerwoAVkaQI/'],
  [10,15,10,15,'com','Taller de educación en emergencias en Chocó con UNICEF',N+'recuperar-aprendizajes-choco'],
+ [10,24,10,24,'ia','Foro EMAD 2026: inteligencia artificial para planear clases de matemáticas','https://ayem-informe-comunidad-2026.uniandes-5570.chatgpt.site/foro'],
  [11,3,11,3,'pos','Grados de posgrado 2026-2','https://www.instagram.com/p/DfXcRD7kZ9s/'],
  [11,11,11,11,'com','Lanzamiento del volumen 17 de Voces y Silencios',EVT+'futuro-educacion-webinar'],
  [11,12,11,12,'ia','Segundo taller del Hub con rectoras y rectores'],
